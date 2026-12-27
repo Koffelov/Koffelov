@@ -5,7 +5,7 @@
 
 Делаю мини-игры для чата на **Twitch**. Зрители угадывают слова, устраивают битвы песен и вместе сражаются с боссом. Собираю оверлеи, таймеры и виджеты для розыгрышей. Их можно подключить к **OBS** как источник браузера.
 
-Ещё пишу скрипты на **Lua** для Roblox и разрабатываю неофициальный Android-клиент для [eblo.id](https://eblo.id).
+Ещё делаю приложения для стримеров под **Windows** и пишу скрипты на **Lua** для Roblox.
 
 <p align="center">
   <a href="https://donatex.gg/donate/username"><img src="./assets/donate.svg" width="286" alt="Поддержать Ishak Games на DonateX"></a>
@@ -14,8 +14,9 @@
 ## <img src="./assets/star.svg" width="21" alt=""> Избранные проекты
 
 <p align="center">
-  <a href="https://koffelov.github.io/reset-radar/"><img src="./assets/reset-radar.svg" width="408" alt="Reset Radar — таймер сброса лимитов Codex и прогноз на неделю"></a>&ensp;
-  <a href="https://github.com/Koffelov/eblo-id-android"><img src="./assets/android.svg" width="408" alt="eblo.id — неофициальный Android-клиент на Java"></a>
+  <a href="https://github.com/Koffelov/limit-hud"><img src="./assets/projects/limit-hud.svg" width="268" alt="Limit HUD — остаток недельного лимита Codex на стриме в OBS"></a>&ensp;
+  <a href="https://github.com/Koffelov/chat-reader"><img src="./assets/projects/chat-reader.svg" width="268" alt="Chat Reader — «Читаю чат» выводит в OBS сообщение из Twitch, которое стример читает вслух"></a>&ensp;
+  <a href="https://koffelov.github.io/reset-radar/"><img src="./assets/projects/reset-radar.svg" width="268" alt="Reset Radar — таймер сброса лимитов Codex и прогноз на неделю"></a>
 </p>
 
 <p align="center">
