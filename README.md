@@ -1,11 +1,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/night.svg">
-  <img width="100%" src="./assets/day.svg" alt="kodolov · KDRSH Games">
+  <img width="100%" src="./assets/day.svg" alt="kodolov · Ishak Games">
 </picture>
 
 Делаю мини-игры для чата на **Twitch**. Зрители угадывают слова, устраивают битвы песен и вместе сражаются с боссом. Собираю оверлеи, таймеры и виджеты для розыгрышей. Их можно подключить к **OBS** как источник браузера.
 
 Ещё пишу скрипты на **Lua** для Roblox и разрабатываю неофициальный Android-клиент для [eblo.id](https://eblo.id).
+
+<p align="center">
+  <a href="https://donatex.gg/donate/username"><img src="./assets/donate.svg" width="286" alt="Поддержать Ishak Games на DonateX"></a>
+</p>
 
 ## <img src="./assets/star.svg" width="21" alt=""> Избранные проекты
 
@@ -36,7 +40,7 @@
 ---
 
 <div align="center">
-  <sub>Сделано для стримеров и их чатов · KDRSH Games</sub>
+  <sub>Сделано для стримеров и их чатов · Ishak Games</sub>
   <br>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=Koffelov.Koffelov&amp;left_color=%23132450&amp;right_color=%23245dff" alt="Просмотры профиля">
 </div>
