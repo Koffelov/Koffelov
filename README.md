@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://github.com/Koffelov/ishak-launcher"><img src="./assets/ishak-launcher.svg" width="61%" align="middle" alt="Ишак лаунчер — открыть проект"></a><a href="https://github.com/Koffelov/ishak-launcher/releases/latest/download/IshakLauncher.exe"><img src="./assets/ishak-download.svg" width="38%" align="middle" alt="Скачать Ишак лаунчер для Windows 10 и 11 x64"></a>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/ishak-games-night.svg">
   <img width="100%" src="./assets/ishak-games-day.svg" alt="kodolov · Ishak Games">
