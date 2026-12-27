@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/night.svg">
-  <img width="100%" src="./assets/day.svg" alt="kodolov · Ishak Games">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ishak-games-night.svg">
+  <img width="100%" src="./assets/ishak-games-day.svg" alt="kodolov · Ishak Games">
 </picture>
 
 Делаю мини-игры для чата на **Twitch**. Зрители угадывают слова, устраивают битвы песен и вместе сражаются с боссом. Собираю оверлеи, таймеры и виджеты для розыгрышей. Их можно подключить к **OBS** как источник браузера.
